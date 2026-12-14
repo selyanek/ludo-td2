@@ -1,0 +1,19 @@
+# Ce qui n'a rien à faire dans l'image de production.
+.git
+.github
+.idea
+.env.local
+.env.*.local
+var
+vendor
+public/assets
+tests
+.editorconfig
+.php-cs-fixer.dist.php
+.php-cs-fixer.cache
+.phpunit.cache
+phpstan.dist.neon
+phpunit.dist.xml
+compose.yaml
+Dockerfile
+README.md
